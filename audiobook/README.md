@@ -10,17 +10,18 @@ manuscrit.docx ─► chapitres ─► balises de bruitage ─► voix + sons + 
 
 ## 1. Installation
 
-Il vous faut **Python 3.10 ou plus récent** et **ffmpeg** :
-- Windows : `winget install ffmpeg` (ou https://ffmpeg.org)
-- Mac : `brew install ffmpeg`
+### Sur Mac
+1. **Une seule fois**, ouvrez l'application **Terminal** (dans Applications › Utilitaires) et collez ces deux lignes, l'une après l'autre :
+   ```bash
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   brew install python ffmpeg
+   ```
+   La première ligne installe Homebrew : elle demande votre mot de passe de session, et rien ne s'affiche pendant que vous le tapez, c'est normal.
+2. Double-cliquez sur **`Lancer Kessio Audio.command`**. Si le Mac refuse de l'ouvrir (« développeur non identifié »), faites un clic droit sur le fichier, puis **Ouvrir**, puis **Ouvrir**.
+3. Au premier lancement, les dépendances s'installent pendant quelques minutes, puis l'interface s'ouvre dans votre navigateur. Laissez la fenêtre du Terminal ouverte pendant que vous travaillez.
 
-Ensuite, selon votre système :
-- **Windows** : double-cliquez sur `lancer.bat` ;
-- **Mac / Linux** : lancez `./lancer.sh`.
-
-Au premier lancement, les dépendances s'installent toutes seules, puis l'interface s'ouvre dans votre navigateur.
-
-Si vous préférez installer à la main : `pip install -r requirements.txt`.
+### Sur Windows / Linux
+Installez Python 3.10 ou plus récent et ffmpeg (`winget install ffmpeg` sous Windows), puis double-cliquez sur `lancer.bat` (Windows) ou lancez `./lancer.sh` (Linux).
 
 ## 2. Utilisation avec l'interface (recommandé)
 
